@@ -22,9 +22,11 @@ I collaborate with [Louise Beer](https://www.louisebeer.com), Artist in Residenc
 
 ### Beyond the Telescope: Ethics, AI, and Sustainability in Astronomy
 
-With [Jaco de Swart](https://jacodeswart.com), a physicist and philosopher in the Department of History and Philosophy of Science, I will co-organise *Beyond the Telescope*, a reading group at the Institute of Astronomy. It brings astronomers together with historians and philosophers of science to look at the field from the outside. Each week takes a different angle: astronomy and imperialism, place, community, development, artificial intelligence, sustainability and ethics, closing with a session on the future of responsible astronomy.
+<img src="images/outreach_beyond_the_telescope.png" alt="Poster for the Beyond the Telescope reading group: Ethics, AI, and Sustainability in Astronomy, Michaelmas 2026, Institute of Astronomy" style="padding-bottom:12px" />
 
-The group will meet on Mondays from 11:30 to 12:30 through Michaelmas term 2026, beginning 19 October, in the Hoyle Committee Room at the Institute of Astronomy, with tea beforehand at 11:00 in the Hoyle Foyer. Anyone interested is welcome to join.
+With [Jaco de Swart](https://jacodeswart.com), a physicist and philosopher in the Department of History and Philosophy of Science, I co-organised *Beyond the Telescope*, a reading group at the Institute of Astronomy. It brought astronomers together with historians and philosophers of science to look at the field from the outside. Each week took a different angle: astronomy and imperialism, place, community, development, artificial intelligence, sustainability and ethics, closing with a session on the future of responsible astronomy.
+
+The group met on Mondays through Michaelmas term 2026, from 19 October to 30 November, at the Institute of Astronomy. The [programme and readings](https://www.hps.cam.ac.uk/news-events/seminars-reading-groups/physics) are on the History and Philosophy of Science website.
 
 &nbsp;
 

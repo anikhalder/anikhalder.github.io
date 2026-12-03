@@ -21,4 +21,6 @@ Dark Energy Survey (DES), LSST Dark Energy Science Collaboration (LSST DESC), Eu
 
 ### Publications
 
+- L. Beer, M. Bothwell, A. Halder, C. Simmonds, *Earth, a cosmic spectacle*, [Nature Astronomy 10, 1592-1595 (2026)](https://doi.org/10.1038/s41550-026-03014-1)
+
 A full list of publications is on [Google Scholar](https://scholar.google.com/citations?user=HZm11dQAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0002-0352-9351).
