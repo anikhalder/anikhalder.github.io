@@ -5,7 +5,7 @@ title: Research
 
 My research connects the physics of galaxy populations with cosmology. Wide-area imaging surveys such as DES, KiDS, Euclid and the Vera C. Rubin Observatory's LSST map the positions, shapes and colours of millions to billions of galaxies. The same data record how galaxies form and evolve and how the large-scale structure of the Universe grows. I develop statistics that extract more of this information than standard 2-point analyses, infer the physical properties of galaxies at survey scale, and model the astrophysical effects that must be understood to interpret the data. A full list of publications is on [Google Scholar](https://scholar.google.com/citations?user=HZm11dQAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0002-0352-9351).
 
-### Understanding galaxy populations for large-scale structure cosmology
+### Understanding galaxy populations for LSS cosmology
 
 <img src="images/popcosmos_KiDS1000_DESI_LRG_sSFR_dust.png" alt="Photometric against spectroscopic redshift for KiDS-1000 galaxies cross-matched to DESI luminous red galaxies, shaded by specific star-formation rate (left) and dust optical depth (right)" style="float:left; padding-bottom:12px" />
 
