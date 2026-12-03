@@ -11,7 +11,7 @@ I enjoy taking astronomy and cosmology to audiences beyond the field, and love c
 
 *picture courtesy: John Hooper*
 
-I collaborate with [Louise Beer](https://www.louisebeer.com), Artist in Residence at the Institute of Astronomy, on her project *Earth, a Cosmic Spectacle*. The project uses photography, sound and conversation to connect audiences to the history of the Earth and to the climate crisis. My part is the cosmological one: how the Universe evolved, and the chain of events that led to life on this planet.
+I collaborate with [Louise Beer](https://www.louisebeer.com), Artist in Residence at the Institute of Astronomy, on her project *Earth, a Cosmic Spectacle*. The project uses photography, sound and conversation to connect audiences to the history of the Earth and to the climate crisis.
 
 - *Earth, a cosmic spectacle*, **Nature Astronomy**, Books & Arts, November 2026. A piece on the project written by Louise with Matthew Bothwell, Charlotte Simmonds and me. [Article](https://doi.org/10.1038/s41550-026-03014-1)
 - *Earth, a Cosmic Spectacle*, **Intellectual Forum, Jesus College, University of Cambridge**, March 2026. Louise presented the project and I joined her on stage for the discussion that followed. [Recording](https://www.youtube.com/watch?v=KYtO5j9uDeA)
@@ -41,7 +41,7 @@ The group met on Mondays through Michaelmas term 2026, from 19 October to 30 Nov
 
 &nbsp;
 
-### Selected talks
+### Selected outreach talks
 
 <img src="images/outreach_wuhan_lensing.jpg" alt="Anik Halder with students from Wuhan College after a talk on gravitational lensing at Jesus College" style="float:left; padding-bottom:12px" />
 
