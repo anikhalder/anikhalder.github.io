@@ -15,6 +15,11 @@ We do this with [pop-cosmos](https://github.com/Cosmo-Pop/pop-cosmos), a generat
 
 Inference at this scale lets us look inside samples that are usually treated as uniform. Within the DESI luminous red galaxy (LRG) selection, commonly assumed to be quenched, we uncover a substantial star-forming sub-population at *z* ≈ 0.4. These galaxies are dusty, which is why they pass a red colour selection (see image above: inferred against spectroscopic redshift for the LRGs, shaded by specific star-formation rate and dust optical depth; figure courtesy: *Halder et al. 2026*). This can have implications for galaxy clustering and other analyses built on LRGs, which we are now investigating.
 
+<img src="images/dusty_sf_collage_edgeon.png" alt="Image cutouts of twelve star-forming galaxies in the DESI LRG selection, two by two in three redshift bins from 0.4 to 1.1, each labelled with its inferred stellar mass, specific star-formation rate, dust optical depth and axis ratio" style="padding-bottom:12px" />
+
+Star-forming galaxies within the DESI LRG selection, in three redshift bins. They are massive, dusty and mostly seen close to edge-on (axis ratio *b/a* ≈ 0.3), where the light passes through more of the dusty disc. (figure courtesy: *own work, imaging from the DESI Legacy Imaging Surveys*)
+
+
 **Halder**, Peiris, Thorp, Leistedt, Mortlock, Jagwani, Tudorache, Deger, Van den Bussche, Leja, Wright (2026)\
 *pop-cosmos: Redshifts and physical properties of KiDS-1000 galaxies*\
 [arXiv:2602.03930](https://arxiv.org/abs/2602.03930) &nbsp; [MNRAS](https://doi.org/10.1093/mnras/stag1590)
