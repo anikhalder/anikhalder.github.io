@@ -2,7 +2,7 @@
 layout: home
 ---
 
-<img align="left" width="430" src="images/Anik_Halder_img.jpg" alt="Photo of Anik Halder" style="float:left; padding-right:12px" />
+<img align="left" width="300" src="images/Anik_Halder_photo.jpeg" alt="Photo of Anik Halder" style="float:left; padding-right:12px" />
 
 Hi! I am Anik (he/him), a Postdoctoral Research Associate at the [Institute of Astronomy](https://www.ast.cam.ac.uk/) and the [Kavli Institute for Cosmology](https://www.kicc.cam.ac.uk/), and a College Postdoctoral Associate at [Jesus College](https://www.jesus.cam.ac.uk/people/anik-halder), University of Cambridge.
 
