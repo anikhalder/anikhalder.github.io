@@ -14,7 +14,7 @@ I enjoy taking astronomy and cosmology to audiences beyond the field, and love c
 I collaborate with [Louise Beer](https://www.louisebeer.com), Artist in Residence at the Institute of Astronomy, on her project *Earth, a Cosmic Spectacle*. The project uses photography, sound and conversation to connect audiences to the history of the Earth and to the climate crisis.
 
 - *Earth, a cosmic spectacle*, **Nature Astronomy**, Books & Arts, November 2026. A piece on the project written by Louise with Matthew Bothwell, Charlotte Simmonds and me. [Article](https://doi.org/10.1038/s41550-026-03014-1)
-- *Earth, a Cosmic Spectacle*, **Intellectual Forum, Jesus College, University of Cambridge**, March 2026. Louise presented the project, I spoke about the history of our Universe, and we then joined for a panel discussion. [Recording](https://www.youtube.com/watch?v=KYtO5j9uDeA)
+- *Earth, a Cosmic Spectacle*, **Intellectual Forum, Jesus College, University of Cambridge**, March 2026. Louise presented the project, I spoke about the history of our Universe, and we then joined for a panel discussion. [Recording](https://www.youtube.com/watch?v=KYtO5j9uDeA) · [News article](https://www.jesus.cam.ac.uk/articles/event-published-article-earth-cosmic-spectacle)
 - *Earth, a Cosmic Spectacle: expert panel*, **Everybody Arts, Halifax**, January 2026. An online panel with Louise and Miranda Lowe CBE, Principal Curator at the Natural History Museum, chaired by Sammi Lukic-Scott, accompanying the exhibition at the Everybody Gallery. [Recording](https://www.everybodyarts.org.uk/news/eacs-panel)
 
 &nbsp;
